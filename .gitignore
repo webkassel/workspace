@@ -1,0 +1,12 @@
+node_modules
+dist
+src-tauri/target
+.env
+.env.local
+*.log
+
+.env.*
+!.env.example
+work/
+outputs/
+.DS_Store
