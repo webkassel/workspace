@@ -43,3 +43,9 @@ npm.cmd run tauri -- build
 ```
 
 The NSIS installer is generated under `src-tauri/target/release/bundle/nsis/`.
+
+## GitHub Pages
+
+The repository workflow in `.github/workflows/deploy-pages.yml` builds the Vite app for `https://webkassel.github.io/workspace/` and publishes the `dist/` artifact. In repository Settings > Pages, set the publishing source to GitHub Actions.
+
+To connect the deployed app to Supabase, add repository Actions variables named `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY`. The app can render without them, but it will show the backend setup notice and will not load shared data.
